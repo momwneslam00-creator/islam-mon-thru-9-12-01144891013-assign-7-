@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+<link rel="stylesheet" href="CSS/style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="CSS/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar bg-white shadow-sm px-4">
+        <a class="navbar-brand fw-bold" href="#"><i class="fas fa-utensils text-danger"></i> What's For Dinner</a>
+        <div class="ms-auto">
+            <i class="fas fa-bookmark"></i>
+            <i class="fas fa-clock-rotate-left"></i>
+            <i class="fas fa-cog"></i>
+            <img src="images/WhatsApp Image 2026-07-13 at 4.17.58 PM (3).jpeg"  class="rounded-circle "  alt="user">
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="meal-container shadow-lg rounded-4 overflow-hidden bg-white">
+            <div class="row g-0">
+                <!-- Left: Image -->
+                <div class="col-md-5 position-relative">
+                    <img id="mealImage" src="" class="meal"  alt="meal">
+                    <div class="rating-badge"><i class="fas fa-star text-warning"></i> <span id="mealRating">4.7</span> (389 reviews)</div>
+                    <div class="info-box">
+                        <div><i class="fas fa-clock text-orange"></i><br><small>Prep Time</small><br><b id="prepTime">20 min</b></div>
+                        <div><i class="fas fa-fire text-danger"></i><br><small>Cook Time</small><br><b id="cookTime">30 min</b></div>
+                        <div><i class="fas fa-users text-primary"></i><br><small>Servings</small><br><b id="servings">4 people</b></div>
+                    </div>
+                </div>
+
+                <!-- Right: Details -->
+                <div class="col-md-7 p-4">
+                    <p id="mealDesc" class="text-muted"></p>
+
+                    <div class="alert alert-warning py-2">
+                        <i class="fas fa-exclamation-triangle"></i> <b>Extended Preparation Time</b><br>
+                        <small>This recipe requires more than 45 minutes to prepare. Plan accordingly!</small>
+                    </div>
+
+                    <ul class="nav nav-tabs mb-3" id="mealTabs">
+                        <li class="nav-item"><a class="nav-link active" data-tab="ingredients"><i class="fas fa-list"></i> Ingredients</a></li>
+                        <li class="nav-item"><a class="nav-link" data-tab="instructions"><i class="fas fa-book"></i> Instructions</a></li>
+                        <li class="nav-item"><a class="nav-link" data-tab="nutrition"><i class="fas fa-chart-pie"></i> Nutrition</a></li>
+                        <li class="nav-item"><a class="nav-link" data-tab="tips"><i class="fas fa-lightbulb"></i> Chef's Tips</a></li>
+                    </ul>
+
+                    <div id="tabContent" style="min-height: 250px;"></div>
+
+                    <button id="randomBtn" class="btn btn-danger mt-3 w-100"><i class="fas fa-sync-alt"></i> Try Another Recipe</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<script src="JS/script.js"></script>
+</body>
+</html>
